@@ -1,0 +1,15 @@
+ESP32_BLE_WiFi_Lib	KEYWORD1
+beginBLE	KEYWORD2
+beginWiFi	KEYWORD2
+setData	KEYWORD2
+updateData	KEYWORD2
+sendBLEData	KEYWORD2
+sendWiFiData	KEYWORD2
+sendWiFiDataJSON	KEYWORD2
+isConnected	KEYWORD2
+isWiFiConnected	KEYWORD2
+getWiFiIP	KEYWORD2
+setUpdateInterval	KEYWORD2
+autoSend	KEYWORD2
+printStatus	KEYWORD2
+update	KEYWORD2
